@@ -57,5 +57,5 @@ public class Main {
         } catch (SQLException e) {
             log.error("Error al insertar el estudiante", e);
         }
-    }
+    }//
 }
